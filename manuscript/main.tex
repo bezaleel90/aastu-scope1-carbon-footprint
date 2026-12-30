@@ -1,0 +1,529 @@
+\documentclass[10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{titling}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage[backend=bibtex,style=apa]{biblatex}
+\usepackage{array}
+\usepackage{orcidlink}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{multirow}
+\usepackage{amsmath}
+\usepackage{siunitx}
+\usepackage{float}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{indentfirst}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{times}
+
+% Set line spacing
+\setstretch{1.1}
+
+% Slightly increase base text size
+\AtBeginDocument{\normalsize\fontsize{11}{13}\selectfont}
+
+% Setup fancy headers and footers (matching the attached PDF format)
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[L]{Melese, 2026}
+\fancyfoot[L]{\small JNSI--Research Paper\\ISSN: 3057-3661 \textperiodcentered\ Vol.\ 2(1)}
+\fancyfoot[C]{\small March 2026\\jnsi@uwse.edu.gh}
+\fancyfoot[R]{\small Page \thepage}
+\setlength{\footskip}{32pt}
+
+% Plain page style for title pages (no header/footer)
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \renewcommand{\headrulewidth}{0pt}%
+  \renewcommand{\footrulewidth}{0pt}%
+}
+
+% Tight spacing to eliminate empty spaces
+\setlength{\textfloatsep}{4pt plus 1pt minus 2pt}
+\setlength{\floatsep}{4pt plus 1pt minus 2pt}
+\setlength{\intextsep}{4pt plus 1pt minus 2pt}
+\setlength{\abovedisplayskip}{4pt plus 1pt minus 2pt}
+\setlength{\belowdisplayskip}{4pt plus 1pt minus 2pt}
+\setlength{\parskip}{0pt}
+\setlength{\topskip}{0pt}
+\setlength{\parindent}{0.5cm}
+
+% Tighter section spacing
+\titlespacing*{\section}{0pt}{8pt plus 2pt minus 2pt}{4pt plus 1pt minus 1pt}
+\titlespacing*{\subsection}{0pt}{6pt plus 2pt minus 2pt}{3pt plus 1pt minus 1pt}
+\titlespacing*{\subsubsection}{0pt}{4pt plus 1pt minus 1pt}{2pt plus 1pt minus 1pt}
+
+% Fix enum spacing
+\setlist{nosep, leftmargin=*, itemsep=0pt, parsep=0pt, topsep=0pt, partopsep=0pt}
+
+% Title
+\title{Assessment of Scope 1 Carbon Footprint in Higher Education: A Case Study of Addis Ababa Science and Technology University}
+\author{Walelign Melese\textsuperscript{1*}}
+\date{}
+
+\begin{document}
+
+% Do not show headers/footers on title pages
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \renewcommand{\headrulewidth}{0pt}%
+  \renewcommand{\footrulewidth}{0pt}%
+}
+
+\begin{titlepage}
+    \centering
+    \vspace*{1cm}
+    {\Large\bfseries Assessment of Scope 1 Carbon Footprint in Higher Education: A Case Study of Addis Ababa Science and Technology University\par}
+    \vspace{1cm}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\textwidth]{carbon_footprint_graphical_abstract.png}
+        \caption*{\textbf{Graphical Abstract:} Summary of AASTU Scope 1 carbon footprint assessment methodology and key findings.}
+    \end{figure}
+\end{titlepage}
+
+\begin{titlepage}
+    \centering
+    \vspace*{1cm}
+    {\Large\bfseries Assessment of Scope 1 Carbon Footprint in Higher Education: A Case Study of Addis Ababa Science and Technology University\par}
+    \vspace{0.5cm}
+    {\normalsize Walelign Melese\textsuperscript{1*}\par}
+    \vspace{0.2cm}
+    {\small
+    \begin{tabular}{@{}c@{}}
+        \textsuperscript{1}Department of Environmental Engineering, Addis Ababa Science and Technology University, Addis Ababa, Ethiopia\\
+        \textsuperscript{*}Corresponding author: hanielcj1234@gmail.com
+    \end{tabular}\par}
+    \vspace{0.5cm}
+    {\large\bfseries Abstract\par}
+    \vspace{0.2cm}
+    \begin{minipage}{0.9\textwidth}
+    \small
+    This research estimates the Scope 1 carbon footprint (CFP) of Addis Ababa Science and Technology University (AASTU), a higher education institution with 8,000 students, using the Greenhouse Gas (GHG) Protocol. The study focuses exclusively on direct emissions from sources owned or controlled by the university, excluding Scope 2 (purchased electricity from Ethiopia's predominantly renewable grid) and Scope 3 (indirect emissions) due to data constraints. The total annual Scope 1 CFP was calculated as \textbf{1,136 tons of CO\(_2\)e}, with transportation (55\%), emergency generators (24.4\%), and student cafeteria cooking (20.6\%) as primary sources. Compared to similar institutions, AASTU's CFP is relatively low due to institutional characteristics and Ethiopia's renewable energy context. Future projections based on geometric progression indicate a potential increase to \textbf{1,481 tons of CO\(_2\)e} within ten years (by 2033). Two mitigation strategies were evaluated: afforestation with 58,562 eucalyptus trees over 23.42 hectares for carbon sequestration, and replacement of diesel vehicles with electric vehicles. A comprehensive cost-benefit analysis adjusted for Ethiopia's inflation rate was conducted, with afforestation costs estimated at 3,251,418 ETB (plug seedlings) or 670,808 ETB (field-grown seedlings), and vehicle electrification requiring a net investment of 3,430,000 ETB with a 2.3-year payback period. The study establishes a Scope 1 emissions baseline and provides actionable recommendations for achieving carbon neutrality in higher education institutions.
+    \end{minipage}
+    \vspace{0.6cm}
+    \begin{minipage}{0.9\textwidth}
+    \small
+    \noindent\textbf{Keywords:} Scope 1 Carbon Footprint; GHG Protocol; Climate Change Mitigation; Carbon Sequestration; Higher Education; Sustainability; Ethiopia.
+    \end{minipage}
+\end{titlepage}
+
+% Start main content with page counter
+\setcounter{page}{2}
+\pagestyle{fancy}
+
+\section{Introduction}
+
+Climate change represents one of the most significant global challenges of the 21st century, with far-reaching implications for ecological systems, human health, and economic stability (Abbass et al., 2022). The increasing concentration of greenhouse gases (GHGs) in the atmosphere, primarily driven by anthropogenic activities, has led to unprecedented changes in global climate patterns, including rising temperatures, extreme weather events, and sea-level rise. In response to this crisis, there is growing recognition of the need for comprehensive action across all sectors of society, including higher education institutions (HEIs) which serve as both centers of knowledge production and significant contributors to environmental impacts (Leal Filho et al., 2015).
+
+Higher Education Institutions play a dual role in climate change mitigation: as operational entities with substantial resource consumption and as educational institutions with the responsibility to model sustainable practices (Tilbury, 2011). With campuses often functioning as small cities, HEIs consume significant amounts of energy, generate waste, and maintain transportation systems that collectively contribute to greenhouse gas emissions. Quantifying these emissions through carbon footprint assessment represents a critical first step toward developing effective mitigation strategies and achieving sustainability goals (Seymour, 2008). The concept of carbon footprint, derived from the broader ecological footprint framework developed by Wackernagel and Rees (1996), provides a specific metric for assessing an organization's contribution to climate change through GHG emissions. For universities, conducting carbon footprint assessments enables the identification of major emission sources, establishes baseline data for tracking progress, and informs strategic planning for emissions reduction (Awanthi \& Navaratne, 2018). These assessments typically follow the GHG Protocol framework, which categorizes emissions into three scopes: Scope 1 (direct emissions), Scope 2 (indirect emissions from purchased energy), and Scope 3 (other indirect emissions) (World Resources Institute, 2015).
+
+\subsection{Literature Review}
+
+Research on university carbon footprints has gained significant momentum globally over the past two decades. Studies from various regions have employed different methodologies and scopes. In North America, comprehensive assessments often include all three scopes (Klein-Banai et al., 2010; Clabeaux et al., 2020), while in Europe, the focus varies by country and institutional capacity (Valls-Val \& Bovea, 2021). In developing regions, studies frequently focus on Scope 1 emissions due to data constraints and methodological challenges (Paredes-Canencio et al., 2024).
+
+In Africa, limited research exists on institutional carbon footprints, with notable exceptions from South Africa (Thapelo et al., 2011), Kenya (Mwangi \& Maranga, 2018), and Nigeria (Oladokun, 2017). These studies consistently identify transportation, energy consumption, and waste management as major emission sources. However, methodological approaches vary significantly, with some studies employing full life cycle assessments while others focus on specific emission sources.
+
+This study addresses several gaps in the existing literature. First, it provides the first comprehensive assessment of a major Ethiopian university's carbon footprint. Second, it contextualizes the findings within Ethiopia's unique energy landscape, where the national grid is predominantly renewable. Third, it offers practical, locally-relevant mitigation strategies with detailed cost-benefit analyses. This study focuses on Addis Ababa Science and Technology University (AASTU), a rapidly growing public university in Ethiopia established in 2011. With a current enrollment of approximately 8,000 students and ambitious expansion plans, AASTU represents an important case study for examining carbon management in the context of Ethiopian higher education. This research provides a foundational assessment of AASTU's Scope 1 emissions, establishing a baseline for future sustainability initiatives and contributing to the growing body of literature on carbon management in African higher education institutions.
+
+\section{Materials and Methods}
+
+\subsection{Study Area and Scope}
+
+\begin{figure}[H] 
+    \centering
+    \includegraphics[width=0.8\textwidth]{study_map.png}
+    \caption{Map of Addis Ababa showing the study area in Akaki-Kaliti sub-city and the AASTU campus detail (Coordinates: 8.8852°N, 38.8098°E).}
+    \label{fig:study_area_map}
+\end{figure}
+
+The study was conducted at the main campus of Addis Ababa Science and Technology University (AASTU), located at coordinates 8.8852°N, 38.8098°E in the Akaki Kality suburb of Addis Ababa, Ethiopia. Established in 2011, AASTU has rapidly grown to become one of Ethiopia's leading institutions for science and technology education, with a current student population of approximately 8,000 and plans for further expansion. The assessment scope focused exclusively on Scope 1 emissions as defined by the GHG Protocol (World Resources Institute, 2015). This scope selection was based on three methodological considerations:
+
+\begin{enumerate}
+    \item \textbf{Scope 2 Exclusion Justification}: Ethiopia's national electricity grid is predominantly renewable, with hydropower accounting for approximately 92\% of generation, wind power for 7\%, and geothermal for less than 1\% (Sani \& Tibebu, 2016). Following the GHG Protocol methodology, Scope 2 emissions from purchased electricity were excluded because Ethiopia's grid emission factor approaches zero.
+    \item \textbf{Scope 3 Exclusion Justification}: Scope 3 emissions were excluded due to significant data collection challenges, time constraints, and budget limitations.
+    \item \textbf{Methodological Focus}: This study prioritizes establishing a robust baseline for Scope 1 emissions, aligning with recommendations for initial carbon footprint assessments in resource-constrained settings (Paredes-Canencio et al., 2024).
+\end{enumerate}
+
+The operational boundaries included three major emission sources: university-owned transportation fleet, emergency electric generators, and cooking activities in student cafeterias. The temporal scope covered the 2022-2023 academic year.
+
+\subsection{Data Collection Methods}
+
+Primary data collection employed multiple approaches: (1) Institutional records review for fuel purchase records, maintenance logs, and vehicle usage reports; (2) Direct measurement of biomass consumption in student cafeterias; (3) Surveys and interviews with facility managers, transportation coordinators, and cafeteria staff; (4) Document analysis of institutional policies and sustainability reports. Secondary data included emission factors from IPCC EFDB and Ethiopia-specific environmental statistics.
+
+\subsection{Analytical Framework}
+
+The study employed the Greenhouse Gas Protocol as the primary analytical framework (World Resources Institute, 2015). The fundamental calculation equation was:
+
+\begin{equation}
+E = AD \times EF
+\label{eq:1}
+\end{equation}
+
+where \(E\) represents total emissions, \(AD\) is activity data, and \(EF\) is the emission factor.
+
+\subsubsection{Transportation Sector Calculations}
+
+\begin{equation}
+E_{\mathrm{transport}} = FC \times EF_{\mathrm{fuel}} \times GWP
+\label{eq:2}
+\end{equation}
+
+where \(FC\) is fuel consumption in liters, \(EF_{\mathrm{fuel}}\) is the fuel-specific emission factor from IPCC (2019), and \(GWP\) is the Global Warming Potential.
+
+\begin{equation}
+E_{\mathrm{transport}} = DT \times FE \times EF_{\mathrm{fuel}}
+\label{eq:3}
+\end{equation}
+
+where \(DT\) is distance traveled (km) and \(FE\) is fuel efficiency (L/km).
+
+\subsubsection{Emergency Generator Calculations}
+
+For emergency generators, emissions were calculated based on total fuel consumption:
+
+\begin{equation}
+E_{\mathrm{generator}} = FC_{\mathrm{diesel}} \times EF_{\mathrm{diesel}}
+\label{eq:4}
+\end{equation}
+
+Alternatively, when operating hours data were available:
+
+\begin{equation}
+E_{\mathrm{generator}} = H_{\mathrm{operation}} \times FR_{\mathrm{diesel}} \times EF_{\mathrm{diesel}}
+\label{eq:5}
+\end{equation}
+
+where \(H_{\mathrm{operation}}\) is operating hours and \(FR_{\mathrm{diesel}}\) is fuel consumption rate (L/hour).
+
+\subsubsection{Cooking Emissions Calculations}
+
+\begin{equation}
+E_{\mathrm{cooking}} = BM_{\mathrm{consumed}} \times EF_{\mathrm{biomass}}
+\label{eq:6}
+\end{equation}
+
+where \(BM_{\mathrm{consumed}}\) is biomass consumed in tons and \(EF_{\mathrm{biomass}}\) is the emission factor for biomass combustion.
+
+\subsection{Mitigation Strategy Analysis}
+
+\subsubsection{Afforestation for Carbon Sequestration}
+
+The number of trees required for carbon sequestration was calculated as:
+
+\begin{equation}
+N_{\mathrm{trees}} = \frac{E_{\mathrm{total}}}{S_{\mathrm{tree}}}
+\label{eq:7}
+\end{equation}
+
+where \(N_{\mathrm{trees}}\) is the number of trees required, \(E_{\mathrm{total}}\) is total emissions (tCO\(_2\)e), and \(S_{\mathrm{tree}}\) is the sequestration rate per tree (tCO\(_2\)e/tree/year). The land area required was determined by:
+
+\begin{equation}
+A_{\mathrm{land}} = \frac{N_{\mathrm{trees}}}{D_{\mathrm{planting}}}
+\label{eq:8}
+\end{equation}
+
+where \(A_{\mathrm{land}}\) is area in hectares and \(D_{\mathrm{planting}}\) is planting density (trees/hectare).
+
+\subsubsection{Vehicle Electrification}
+
+Net cost analysis followed standard financial methods (Gómez et al., 2016):
+
+\begin{equation}
+\mathrm{Net\ Cost} = C_{\mathrm{purchase}} - R_{\mathrm{sale}} + \sum_{t=1}^{n}\frac{(O_{\mathrm{diesel}} - O_{\mathrm{electric}})}{(1+r)^{t}}
+\label{eq:9}
+\end{equation}
+
+where \(C_{\mathrm{purchase}}\) is electric vehicle purchase cost, \(R_{\mathrm{sale}}\) is revenue from selling diesel vehicles, \(O_{\mathrm{diesel}}\) and \(O_{\mathrm{electric}}\) are annual operating costs, \(r\) is discount rate, and \(n\) is vehicle lifetime.
+
+\subsection{Data Analysis and Projection}
+
+Future emissions were projected using geometric progression:
+
+\begin{equation}
+E_{t} = E_{0} \times (1 + r)^{t}
+\label{eq:10}
+\end{equation}
+
+where \(E_{t}\) is emissions at year \(t\), \(E_{0}\) is baseline emissions, and \(r\) is annual growth rate. Based on historical trends at AASTU and institutional expansion plans, growth rates of 2\% were applied to transport and energy sectors, while a higher rate of 5\% was applied to cooking emissions reflecting projected student population increases. All financial analyses were adjusted for inflation using Ethiopia's historical rates.
+
+\begin{table}[H]
+    \centering
+    \caption{Emission Factors Used in Carbon Footprint Calculation}
+    \label{tab:emission-factors}
+    \begin{tabular}{@{}lcc@{}}
+        \toprule
+        \textbf{Fuel/Source} & \textbf{Emission Factor} & \textbf{Unit} \\
+        \midrule
+        Diesel (Transport) & 2.68 & kg CO\(_2\)e/L \\
+        Diesel (Stationary) & 2.68 & kg CO\(_2\)e/L \\
+        Biomass (Wood) & 1,747.2 & kg CO\(_2\)e/ton \\
+        \bottomrule
+        \multicolumn{3}{l}{\small \textit{Source: IPCC (2019)}} \\
+    \end{tabular}
+\end{table}
+
+\begin{table}[H]
+    \centering
+    \caption{Global Warming Potential (GWP) Values}
+    \label{tab:gwp}
+    \begin{tabular}{@{}lcc@{}}
+        \toprule
+        \textbf{Gas} & \textbf{GWP} & \textbf{Source} \\
+        \midrule
+        CH\(_4\) & 28 & IPCC (2014) \\
+        N\(_2\)O & 265 & IPCC (2014) \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\section{Results}
+
+\subsection{Current Carbon Footprint Composition}
+
+The comprehensive assessment revealed that AASTU's total annual Scope 1 carbon footprint is \textbf{1,136 tons of CO\(_2\)e}. The transportation sector emerged as the largest contributor at 55\%.
+
+\begin{table}[H]
+    \centering
+    \caption{AASTU's Annual Scope 1 Carbon Footprint by Emission Source}
+    \label{tab:cfp-sources}
+    \begin{tabular}{@{}lccc@{}}
+        \toprule
+        \textbf{Emission Source} & \textbf{Emissions (tCO\(_2\)e)} & \textbf{Percentage} & \textbf{GHGP Scope} \\
+        \midrule
+        University Vehicle Fleet & 624.8 & 55.0\% & Scope 1 \\
+        Emergency Generators & 277.2 & 24.4\% & Scope 1 \\
+        Student Cafeteria Cooking & 234.0 & 20.6\% & Scope 1 \\
+        \midrule
+        \textbf{Total Scope 1 Emissions} & \textbf{1,136.0} & \textbf{100.0\%} & \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\subsection{Comparative Analysis}
+
+AASTU demonstrates relatively low emissions per capita (0.12 tCO\(_2\)e/person) compared to international benchmarks (Table \ref{tab:comparative}).
+
+\begin{table}[H]
+    \centering
+    \caption{Comparative Scope 1 Carbon Footprint Analysis}
+    \label{tab:comparative}
+    \begin{tabular}{@{}lccc@{}}
+        \toprule
+        \textbf{University} & \textbf{Country} & \textbf{Scope 1 (tCO\(_2\)e)} & \textbf{CFP/Capita} \\
+        \midrule
+        AASTU & Ethiopia & 1,136 & 0.12 \\
+        University of Haripur & Pakistan & 578.9 & 0.14 \\
+        University of Nairobi & Kenya & 15,240 & 0.38 \\
+        University of Cape Town & South Africa & 45,320 & 0.57 \\
+        Clemson University\footnotemark[1] & USA & 270.0 & 0.01 \\
+        University of Cambridge\footnotemark[2] & UK & 17,388 & 1.74 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\footnotetext[1]{Clemson University value represents a subset of Scope 1 emissions, not comprehensive inventory}
+\footnotetext[2]{University of Cambridge includes significant research-related Scope 1 emissions}
+
+\subsection{Future Emission Projections}
+
+Based on geometric progression models, emissions were projected to increase 30.3\% over ten years, reaching approximately \textbf{1,481 tons CO\(_2\)e by 2033} (Table \ref{tab:projection}).
+
+\begin{table}[H]
+    \centering
+    \caption{10-Year Scope 1 Carbon Footprint Projection (2023-2033)}
+    \label{tab:projection}
+    \begin{tabular}{@{}lccccc@{}}
+        \toprule
+        \textbf{Year} & \textbf{Transport} & \textbf{Energy} & \textbf{Cooking} & \textbf{Total} \\
+        \midrule
+        2023 (Baseline) & 624.8 & 277.2 & 234.0 & \textbf{1,136.0} \\
+        2024 & 637.3 & 282.7 & 245.7 & 1,165.7 \\
+        2025 & 650.1 & 288.4 & 258.0 & 1,196.5 \\
+        2026 & 663.1 & 294.1 & 270.9 & 1,228.1 \\
+        2027 & 676.4 & 300.0 & 284.4 & 1,260.8 \\
+        2028 & 689.9 & 306.0 & 298.6 & 1,294.5 \\
+        2029 & 703.7 & 312.1 & 313.6 & 1,329.4 \\
+        2030 & 717.8 & 318.4 & 329.2 & 1,365.4 \\
+        2031 & 732.1 & 324.8 & 345.7 & 1,402.6 \\
+        2032 & 746.8 & 331.3 & 363.0 & 1,441.1 \\
+        2033 & 761.7 & 337.9 & 381.1 & \textbf{1,480.7} \\
+        \bottomrule
+        \multicolumn{6}{l}{\small \textit{Note: Projections assume 2\% annual growth for transport and energy, 5\% for cooking}} \\
+    \end{tabular}
+\end{table}
+
+\subsection{Mitigation Strategy Requirements}
+
+\subsubsection{Afforestation}
+
+To sequester baseline emissions of 1,136 tCO\(_2\)e requires 58,562 \textit{Eucalyptus globulus} trees over 23.42 hectares (Table \ref{tab:afforestation}). Eucalyptus was selected based on its fast growth rate and widespread use in Ethiopian afforestation projects (Bahru et al., 2023), though ecological considerations suggest future diversification.
+
+\begin{table}[H]
+    \centering
+    \caption{Afforestation Requirements for Emission Sequestration}
+    \label{tab:afforestation}
+    \begin{tabular}{@{}lccc@{}}
+        \toprule
+        \textbf{Time Period} & \textbf{Emissions (tCO\(_2\)e)} & \textbf{Trees Required} & \textbf{Land (ha)} \\
+        \midrule
+        Current Year (2023) & 1,136 & 45,440 & 18.18 \\
+        2033 (10-year projection) & 1,481 & 59,240 & 23.70 \\
+        \bottomrule
+        \multicolumn{4}{l}{\small \textit{Note: Based on sequestration rate of 0.025 tCO\(_2\)e/tree/year}} \\
+        \multicolumn{4}{l}{\small \textit{and planting density of 2,500 trees/hectare}} \\
+    \end{tabular}
+\end{table}
+
+\subsubsection{Vehicle Electrification}
+
+Replacing six high-usage diesel vehicles with electric alternatives requires a net investment of 3,430,000 ETB with a payback period of 2.3 years (Table \ref{tab:electrification}).
+
+\begin{table}[H]
+    \centering
+    \caption{Vehicle Electrification Cost-Benefit Analysis}
+    \label{tab:electrification}
+    \begin{tabular}{@{}lccc@{}}
+        \toprule
+        \textbf{Parameter} & \textbf{Diesel Fleet} & \textbf{Electric Fleet} & \textbf{Net Difference} \\
+        \midrule
+        Number of Vehicles & 6 & 6 & - \\
+        Purchase Cost (ETB) & - & 29,000,000 & - \\
+        Sale Revenue (ETB) & 25,770,000 & - & - \\
+        Annual Fuel Cost (ETB) & 1,560,000 & 468,000 & -1,092,000 \\
+        Annual Maintenance (ETB) & 312,000 & 156,000 & -156,000 \\
+        \midrule
+        Payback Period (years) & - & - & \textbf{2.3} \\
+        Net Investment Required (ETB) & - & - & \textbf{3,430,000} \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\subsection{Cost Analysis}
+
+Afforestation costs vary significantly based on seedling type: plug seedlings require 3,251,418 ETB total 10-year cost, while field-grown seedlings cost 670,808 ETB (Table \ref{tab:cost}). Integrating both mitigation strategies would reduce emissions by approximately 55\% immediately through vehicle electrification while establishing long-term carbon neutrality through afforestation.
+
+\begin{table}[H]
+    \centering
+    \caption{Afforestation Cost Analysis (Inflation-Adjusted)}
+    \label{tab:cost}
+    \begin{tabular}{@{}lcc@{}}
+        \toprule
+        \textbf{Cost Component} & \textbf{Plug Seedlings (ETB)} & \textbf{Field-Grown (ETB)} \\
+        \midrule
+        Initial Planting (Year 1) & 1,431,675 & 295,425 \\
+        Maintenance (Years 2-10) & 1,819,743 & 375,383 \\
+        \midrule
+        \textbf{Total 10-Year Cost} & \textbf{3,251,418} & \textbf{670,808} \\
+        Annual Average Cost & 325,142 & 67,081 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\section{Discussion}
+
+The dominance of transportation emissions (55\%) at AASTU aligns with patterns observed in many university carbon footprint studies in developing countries (Mwangi \& Maranga, 2018; Oladokun, 2017), though the magnitude differs based on institutional characteristics (Valls-Val \& Bovea, 2021). The relatively low per capita emissions at AASTU compared to international benchmarks reflect both challenges and opportunities for maintaining low-emission growth as the institution expands (Clabeaux et al., 2020). The methodological approach demonstrates the applicability of the GHG Protocol in African university contexts (Paredes-Canencio et al., 2024). The exclusive focus on Scope 1 emissions represents a practical approach for initial assessments in resource-constrained settings (Yañez et al., 2019). The choice of \textit{Eucalyptus globulus} for afforestation warrants careful consideration of ecological impacts (Morales et al., 2023; Bahru et al., 2023). While eucalyptus offers rapid growth and high carbon sequestration rates, future iterations should consider mixed-species plantings incorporating native Ethiopian species such as \textit{Juniperus procera} or \textit{Hagenia abyssinica} to enhance biodiversity and ecosystem resilience (Seddon et al., 2020; Jagger \& Kittner, 2017). The vehicle electrification strategy presents a compelling opportunity given Ethiopia's growing interest in electric mobility. The 2.3-year payback period is comparable to similar analyses (Gómez et al., 2016) and is particularly attractive given rising global fuel prices. The significant cost difference between seedling types (3.25M ETB vs. 0.67M ETB) highlights the importance of careful cultivation method selection and the potential for cost-effective afforestation using field-grown seedlings.
+
+\section{Conclusion}
+
+This study provides the first comprehensive assessment of the Scope 1 carbon footprint of Addis Ababa Science and Technology University, establishing a baseline of \textbf{1,136 tons of CO\(_2\)e annually} with transportation as the dominant emission source (55\%). The projected increase to \textbf{1,481 tons CO\(_2\)e by 2033} underscores the urgency of implementing mitigation measures. The evaluated strategies—afforestation and vehicle electrification—offer practical, cost-effective pathways toward carbon neutrality, with vehicle electrification providing immediate emissions reduction and afforestation offering long-term sequestration capacity. However, the exclusive focus on eucalyptus should be reconsidered in favor of more ecologically diverse approaches incorporating native species. Future research should expand to Scope 3 emissions, develop institution-specific emission factors, and conduct long-term monitoring of implemented mitigation measures. Implementation of the proposed mitigation measures would position AASTU as a leader in campus sustainability in Ethiopia and provide a replicable model for other higher education institutions in the region.
+
+\section*{Declarations}
+
+\noindent \textbf{Author contribution statement.} Walelign Melese: Sole author; conceptualization, methodology development, data collection, formal analysis, writing-original draft preparation, and project administration.
+
+\noindent \textbf{Consent and Ethical Approval.} Not applicable. This study used institutional records, surveys, and direct measurements; no human subjects research requiring ethical approval was conducted.
+
+\noindent \textbf{Competing Interests.} Authors have declared that they have no known competing financial interests or non-financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+\noindent \textbf{Acknowledgements.} The author appreciates the AASTU administration for facilitating data access, and colleagues in the Department of Environmental Engineering for their support and constructive feedback.
+
+\noindent \textbf{Funding.} This research received no external funding. The study was conducted as part of academic requirements for the Bachelor of Science in Environmental Engineering program at Addis Ababa Science and Technology University.
+
+\noindent \textbf{Supplementary Material.} Supplementary materials including detailed calculation worksheets, emission factor sources, comparative data tables, and sensitivity analysis results are available from the corresponding author upon reasonable request.
+
+\begin{thebibliography}{99}
+
+\bibitem{abbass2022review}
+Abbass, K., Qasim, M. Z., Song, H., Murshed, M., Mahmood, H., \& Younis, I. (2022). A review of the global climate change impacts, adaptation, and sustainable mitigation measures. \textit{Environmental Science and Pollution Research}, 29(28), 42539-42559.
+
+\bibitem{awanthi2018carbon}
+Awanthi, M. G. G., \& Navaratne, C. M. (2018). Carbon footprint of an organization: A tool for monitoring impacts on global warming. \textit{Procedia Engineering}, 212, 729-735.
+
+\bibitem{bahru2023effect}
+Bahru, T., Eshete, N., \& Woldemariam, Z. (2023). Effect of spacing on survival and growth performance of Eucalyptus grandis at Holeta Research Site, Central Ethiopia. \textit{International Journal of Forestry Research}, 2023, 9957776.
+
+\bibitem{clabeaux2020assessing}
+Clabeaux, R., Carbajales-Dale, M., Ladner, D., \& Walker, T. (2020). Assessing the carbon footprint of a university campus using a life cycle assessment approach. \textit{Journal of Cleaner Production}, 273, 122600.
+
+\bibitem{gomez2016carbon}
+Gómez, N., Cadarso, M. A., \& Monsalve, F. (2016). Carbon footprint of a university in a multiregional model: The case of the University of Castilla-La Mancha. \textit{Journal of Cleaner Production}, 138, 119-130.
+
+\bibitem{jaggar2017deforestation}
+Jagger, P., \& Kittner, N. (2017). Deforestation and biomass fuel dynamics in Uganda. \textit{Biomass and Bioenergy}, 105, 1-9.
+
+\bibitem{klein2010greenhouse}
+Klein-Banai, C., Theis, T. L., Brecheisen, T. A., \& Banai, A. (2010). A greenhouse gas inventory as a measure of sustainability for an urban public research university. \textit{Environmental Practice}, 12(1), 35-47.
+
+\bibitem{leal2015future}
+Leal Filho, W., Manolas, E., \& Pace, P. (2015). The future we want: Key issues on sustainable development in higher education after Rio and the UN decade of education for sustainable development. \textit{International Journal of Sustainability in Higher Education}, 16(1), 112-129.
+
+\bibitem{morales2023eucalyptus}
+Morales, M. M., Tonini, H., Behling, M., \& Hoshide, A. K. (2023). Eucalyptus carbon stock research in an integrated livestock-forestry system in Brazil. \textit{Sustainability}, 15(10), 7750.
+
+\bibitem{mwangi2018carbon}
+Mwangi, J. K., \& Maranga, V. K. (2018). Carbon footprint of higher education institutions: A case study of Kenyatta University, Kenya. \textit{International Journal of Environmental Sciences}, 7(2), 1-12.
+
+\bibitem{oladokun2017carbon}
+Oladokun, O. (2017). Carbon footprint estimation in higher educational institutions: A tool for environmental sustainability. \textit{Journal of Cleaner Production}, 167, 1501-1512.
+
+\bibitem{paredes2024carbon}
+Paredes-Canencio, K. N., Lasso, A., Castrillon, R., Vidal-Medina, J. R., \& Quispe, E. C. (2024). Carbon footprint of higher education institutions. \textit{Environment, Development and Sustainability}.
+
+\bibitem{sani2016addis}
+Sani, H., \& Tibebu, A. (2016). \textit{Addis Ababa GHG Emissions Inventory Report for 2016}. Ethiopian Environmental Protection Authority.
+
+\bibitem{seddon2020understanding}
+Seddon, N., Chausson, A., Berry, P., Girardin, C. A., Smith, A., \& Turner, B. (2020). Understanding the value and limits of nature-based solutions to climate change and other global challenges. \textit{Philosophical Transactions of the Royal Society B}, 375(1794), 20190120.
+
+\bibitem{seymour2008understanding}
+Seymour, R. (2008). Understanding the global warming discussion: Climate change as a context for developing standards-based research skills in secondary school students. Dominican University of California.
+
+\bibitem{thapelo2011carbon}
+Thapelo, C. M. L., Mungwe, N. W., Guma, M., \& Marquard, A. (2011). Carbon footprint of the University of Cape Town. \textit{Journal of Energy in Southern Africa}, 22(2), 2-12.
+
+\bibitem{tilbury2011higher}
+Tilbury, D. (2011). Higher education for sustainability: A global overview of commitment and progress. \textit{Higher Education in the World}, 4, 18-28.
+
+\bibitem{valls2021carbon}
+Valls-Val, K., \& Bovea, M. D. (2021). Carbon footprint in higher education institutions: A literature review and prospects for future research. \textit{Clean Technologies and Environmental Policy}, 23(9), 2523-2542.
+
+\bibitem{wackernagel1996our}
+Wackernagel, M., \& Rees, W. E. (1996). \textit{Our ecological footprint: Reducing human impact on the earth}. New Society Publishers.
+
+\bibitem{wri2015greenhouse}
+World Resources Institute. (2015). \textit{The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard (Revised Edition)}. World Resources Institute.
+
+\bibitem{yanez2019carbon}
+Yáñez, P., Sinha, A., \& Vásquez, M. (2019). Carbon footprint estimation in a university campus: Evaluation and insights. \textit{Sustainability}, 12(1), 181.
+
+\bibitem{ipcc2014}
+IPCC. (2014). \textit{Climate Change 2014: Synthesis Report}. Contribution of Working Groups I, II and III to the Fifth Assessment Report. Geneva, Switzerland.
+
+\bibitem{ipcc2019}
+IPCC. (2019). \textit{2019 Refinement to the 2006 IPCC Guidelines for National Greenhouse Gas Inventories}. Intergovernmental Panel on Climate Change.
+
+\bibitem{usepa2022}
+US EPA. (2022). \textit{Greenhouse Gas Emissions from a Typical Passenger Vehicle}. United States Environmental Protection Agency.
+
+\end{thebibliography}
+
+\end{document}

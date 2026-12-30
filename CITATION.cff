@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "Assessment of Scope 1 Carbon Footprint in Higher Education: A Case Study of Addis Ababa Science and Technology University"
+message: "If you use these datasets, calculations, or figures, please cite the accompanying JNSI article and this repository."
+type: software
+url: "https://github.com/bezaleel90/aastu-scope1-carbon-footprint"
+repository-code: "https://github.com/bezaleel90/aastu-scope1-carbon-footprint"
+authors:
+  - family-names: "Melese"
+    given-names: "Walelign"
+    email: "hanielcj1234@gmail.com"
+    affiliation: "Department of Environmental Engineering, Addis Ababa Science and Technology University, Addis Ababa, Ethiopia"
+preferred-citation:
+  type: article
+  title: "Assessment of Scope 1 Carbon Footprint in Higher Education: A Case Study of Addis Ababa Science and Technology University"
+  journal: "Journal of Nature-Based Solutions and Innovations (JNSI)"
+  volume: 2
+  issue: 1
+  year: 2026
+  month: 3
+  issn: "3057-3661"
+  authors:
+    - family-names: "Melese"
+      given-names: "Walelign"
+license: MIT
+date-released: "2026-03-01"
+keywords:
+  - carbon footprint
+  - Scope 1 emissions
+  - GHG Protocol
+  - higher education sustainability
+  - AASTU
+  - Ethiopia
+  - afforestation
+  - vehicle electrification

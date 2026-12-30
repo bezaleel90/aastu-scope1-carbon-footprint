@@ -1,0 +1,12 @@
+{
+  "baseline_scope1_tco2e": 1136.0,
+  "projected_2033_tco2e": 1480.7,
+  "ten_year_growth_pct": 30.34,
+  "implied_transport_diesel_liters_per_yr": 233134.3,
+  "implied_generator_diesel_liters_per_yr": 103432.8,
+  "implied_cafeteria_biomass_tons_per_yr": 133.93,
+  "ev_annual_operating_savings_etb": 1248000.0,
+  "ev_reported_net_investment_etb": 3430000.0,
+  "afforestation_plug_10yr_etb": 3251418.0,
+  "afforestation_field_grown_10yr_etb": 670808.0
+}

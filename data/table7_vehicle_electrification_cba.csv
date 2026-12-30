@@ -1,0 +1,8 @@
+parameter,diesel_fleet,electric_fleet,net_difference,unit
+Number of Vehicles,6,6,0,vehicles
+Purchase Cost,,29000000,,ETB
+Sale Revenue,25770000,,,ETB
+Annual Fuel Cost,1560000,468000,-1092000,ETB/year
+Annual Maintenance,312000,156000,-156000,ETB/year
+Net Investment Required,,,3430000,ETB
+Payback Period,,,2.3,years

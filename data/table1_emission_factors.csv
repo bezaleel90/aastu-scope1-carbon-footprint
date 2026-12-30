@@ -1,0 +1,4 @@
+fuel_or_source,emission_factor,unit,source
+Diesel (Transport),2.68,kg CO2e/L,IPCC (2019)
+Diesel (Stationary),2.68,kg CO2e/L,IPCC (2019)
+Biomass (Wood),1747.2,kg CO2e/ton,IPCC (2019)
